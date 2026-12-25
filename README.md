@@ -32,3 +32,8 @@ npm run tauri dev
 npm run tauri build
 ```
 > Tauri 需在对应目标系统上原生构建（在 Windows 上打包 Windows 安装包，在 macOS 上打包 `.app` / `.dmg`，或通过 GitHub Actions `macos-latest` 自动构建）。
+
+## 许可证
+
+本项目采用 **MIT + NO CLAUDE License (MITNC-1.0)**（`LicenseRef-MITNC-1.0`），详见 [LICENSE](./LICENSE)。
+

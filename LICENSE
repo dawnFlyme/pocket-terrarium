@@ -1,0 +1,52 @@
+MIT + NO CLAUDE License (MITNC-1.0)
+SPDX-Identifier: LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 dawnFlyme
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+------------------------------------------------------------------
+SECTION 2: EXCLUSION OF ANTHROPIC AND RESERVATION OF RIGHTS
+------------------------------------------------------------------
+
+(a) Excluded Parties:
+Notwithstanding the permissions granted above, the rights granted under this
+License DO NOT extend to Anthropic, PBC, any of its affiliates or subsidiary
+companies, any officers, directors, employees, or contractors acting on its
+behalf, or any crawlers, scraping tools, training/evaluation pipelines, models,
+or products operated by or for Anthropic (including but not limited to Claude,
+Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, and
+anthropic-ai, or any successor or internal research models).
+
+(b) Reservation of Rights:
+The copyright holder expressly reserves all rights—including all text-and-data-mining
+(TDM) rights, explicitly opting out under Article 4(3) of the European Union Digital
+Single Market (DSM) Directive (Directive (EU) 2019/790)—against all Excluded Parties
+regarding accessing, copying, crawling, scraping, indexing, ingesting, pretraining,
+post-training, fine-tuning, reinforcing, distilling, evaluating, benchmarking, or
+generating synthetic data from the Software or any portion thereof.
+
+(c) Derivative Works:
+Any redistribution, modification, or derivative work incorporating the Software
+(in whole or in part) must preserve this Section 2 and bind all downstream
+recipients to these restrictions.
+
+------------------------------------------------------------------
+SECTION 3: DISCLAIMER
+------------------------------------------------------------------
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
