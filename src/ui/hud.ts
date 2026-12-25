@@ -44,7 +44,7 @@ export class TerrariumHud {
     this.dexBtn = this.makeBtn('📖', '生物图鉴', () =>
       this.handlers.onTogglePanel('dex')
     );
-    this.passBtn = this.makeBtn('📌', '锁定鼠标穿透（托盘可解锁）', () =>
+    this.passBtn = this.makeBtn('📌', '锁定鼠标穿透（托盘/菜单栏可解锁）', () =>
       this.handlers.onToggleClickThrough()
     );
 

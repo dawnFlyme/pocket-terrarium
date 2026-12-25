@@ -10,15 +10,13 @@ struct ClickThroughState(AtomicBool);
 
 fn position_bottom_right(window: &WebviewWindow) {
     if let Ok(Some(monitor)) = window.current_monitor() {
-        let screen_size = monitor.size();
-        let screen_pos = monitor.position();
+        let work_area = monitor.work_area();
         let scale = monitor.scale_factor();
         let win_w = (320.0 * scale) as i32;
         let win_h = (360.0 * scale) as i32;
-        let margin_x = (20.0 * scale) as i32;
-        let margin_y = (56.0 * scale) as i32;
-        let x = screen_pos.x + screen_size.width as i32 - win_w - margin_x;
-        let y = screen_pos.y + screen_size.height as i32 - win_h - margin_y;
+        let margin = (18.0 * scale) as i32;
+        let x = work_area.position.x + work_area.size.width as i32 - win_w - margin;
+        let y = work_area.position.y + work_area.size.height as i32 - win_h - margin;
         let _ = window.set_position(PhysicalPosition::new(x, y));
     }
 }
@@ -85,13 +83,20 @@ pub fn run() {
             reset_window_position
         ])
         .setup(|app| {
+            // macOS 下隐藏 Dock 图标，仅作为桌面常驻挂件与顶部菜单栏图标存在
+            #[cfg(target_os = "macos")]
+            app.set_activation_policy(tauri::ActivationPolicy::Accessory);
+
             if let Some(window) = app.get_webview_window("main") {
                 position_bottom_right(&window);
             }
 
-            let toggle_show = MenuItem::with_id(app, "toggle_show", "显示 / 隐藏生态瓶", true, None::<&str>)?;
-            let toggle_pass = MenuItem::with_id(app, "toggle_pass", "切换鼠标穿透", true, None::<&str>)?;
-            let reset_pos = MenuItem::with_id(app, "reset_pos", "重置到右下角", true, None::<&str>)?;
+            let toggle_show =
+                MenuItem::with_id(app, "toggle_show", "显示 / 隐藏生态瓶", true, None::<&str>)?;
+            let toggle_pass =
+                MenuItem::with_id(app, "toggle_pass", "切换鼠标穿透", true, None::<&str>)?;
+            let reset_pos =
+                MenuItem::with_id(app, "reset_pos", "重置到右下角", true, None::<&str>)?;
             let quit = MenuItem::with_id(app, "quit", "退出", true, None::<&str>)?;
             let menu = Menu::with_items(app, &[&toggle_show, &toggle_pass, &reset_pos, &quit])?;
 
