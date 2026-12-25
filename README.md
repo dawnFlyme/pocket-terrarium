@@ -2,6 +2,8 @@
 
 一款基于 **Tauri v2 + TypeScript + HTML5 Canvas 2D** 的跨平台（Windows / macOS）治愈系桌面透明生态瓶挂件。
 
+🌐 **在线试玩（网页版）**：https://dawnflyme.github.io/pocket-terrarium/
+
 ## 功能特点
 - **无打扰常驻桌面**：无边框透明置顶窗口，自动停靠屏幕右下角工作区；Windows 隐藏任务栏、macOS 隐藏 Dock 图标，仅保留托盘/菜单栏控制，支持一键鼠标穿透。
 - **治愈收集与繁育**：6 个物种 × 4 种花色 = 24 格图鉴，支持喂食加速成长、擦除瓶壁青苔、轻敲玻璃水波互动、离线微光收益与同种成熟生物变异繁育。
@@ -32,6 +34,14 @@ npm run tauri dev
 npm run tauri build
 ```
 > Tauri 需在对应目标系统上原生构建（在 Windows 上打包 Windows 安装包，在 macOS 上打包 `.app` / `.dmg`，或通过 GitHub Actions `macos-latest` 自动构建）。
+
+### macOS 首次打开提示说明（未签名版）
+若从 GitHub Releases 下载的 `.dmg` 首次打开提示“无法验证开发者”或“已损坏”，将应用拖入「应用程序」后任选以下一种方式即可永久正常打开：
+- **图形界面**：前往「系统设置 → 隐私与安全性」，点击底部的 **仍要打开**。
+- **终端一行命令**：
+  ```bash
+  xattr -cr "/Applications/Pocket Terrarium.app"
+  ```
 
 ## 许可证
 
