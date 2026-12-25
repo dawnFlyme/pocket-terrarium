@@ -19,11 +19,8 @@ jobs:
             args: ''
             artifact_name: pocket-terrarium-windows
           - platform: macos-latest
-            args: '--target aarch64-apple-darwin'
-            artifact_name: pocket-terrarium-macos-apple-silicon
-          - platform: macos-latest
-            args: '--target x86_64-apple-darwin'
-            artifact_name: pocket-terrarium-macos-intel
+            args: '--target universal-apple-darwin'
+            artifact_name: pocket-terrarium-macos-universal
 
     runs-on: ${{ matrix.platform }}
 
@@ -61,7 +58,7 @@ jobs:
           args: ${{ matrix.args }}
           tagName: ${{ startsWith(github.ref, 'refs/tags/') && github.ref_name || '' }}
           releaseName: 'Pocket Terrarium ${{ github.ref_name }}'
-          releaseBody: '桌角微光 · 桌面生态瓶（Windows & macOS 安装包）'
+          releaseBody: '桌角微光 · 桌面生态瓶（Windows & macOS Universal 安装包）'
           releaseDraft: true
           prerelease: false
 
