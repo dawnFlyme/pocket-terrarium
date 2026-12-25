@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>桌角微光 · 桌面生态瓶</title>
+  </head>
+  <body>
+    <div id="app" class="app-shell">
+      <div class="terrarium-stage" id="terrarium-stage">
+        <canvas id="terrarium-canvas"></canvas>
+        <div id="toast-layer" class="toast-layer" aria-live="polite"></div>
+        <div id="hud-bar" class="hud-bar" role="toolbar" aria-label="生态瓶操作栏"></div>
+        <div id="panel-layer" class="panel-layer" hidden></div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
